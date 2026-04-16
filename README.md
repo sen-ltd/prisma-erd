@@ -169,3 +169,10 @@ The parser is split into four small modules you can read in one sitting:
 ## License
 
 MIT.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/prisma-erd/
+- 📝 dev.to: https://dev.to/sendotltd/parsing-prisma-schema-by-hand-a-300-line-cli-that-emits-mermaid-er-diagrams-599
+<!-- /sen-publish:links -->
